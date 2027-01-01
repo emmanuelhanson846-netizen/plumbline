@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#f4f1ea"/>
+  <rect x="60" y="50" width="480" height="700" rx="8" fill="#fff" stroke="#d6d0c4" stroke-width="2"/>
+  <text x="300" y="130" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#14213d">SAMPLE DOCUMENT</text>
+  <text x="300" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#8a8478">Demo placeholder: no real file is stored for this record</text>
+  <g fill="#e7e2d8">
+    <rect x="110" y="220" width="380" height="12" rx="6"/><rect x="110" y="250" width="340" height="12" rx="6"/>
+    <rect x="110" y="280" width="360" height="12" rx="6"/><rect x="110" y="310" width="300" height="12" rx="6"/>
+    <rect x="110" y="370" width="380" height="12" rx="6"/><rect x="110" y="400" width="320" height="12" rx="6"/>
+    <rect x="110" y="430" width="350" height="12" rx="6"/><rect x="110" y="460" width="260" height="12" rx="6"/>
+  </g>
+  <circle cx="430" cy="620" r="55" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <text x="430" y="627" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#c9a227">PLUMBLINE</text>
+  <path d="M110 640 C 150 600, 190 670, 240 625" stroke="#14213d" stroke-width="3" fill="none"/>
+</svg>

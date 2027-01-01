@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Plumbline app icon"><title>Plumbline app icon</title><rect width="512" height="512" rx="112" fill="#142B3B"/>
+  <g>
+    <line x1="209.20000000000002" y1="133.2" x2="209.20000000000002" y2="262.8" stroke="#F5F3EE" stroke-width="28.8" stroke-linecap="round"/>
+    <circle cx="270.4" cy="190.8" r="61.2" fill="none" stroke="#F5F3EE" stroke-width="28.8"/>
+    <line x1="209.20000000000002" y1="262.8" x2="209.20000000000002" y2="306.0" stroke="#F5F3EE" stroke-width="9.360000000000001"/>
+    <rect x="187.60000000000002" y="302.4" width="43.2" height="16.2" rx="5.04" fill="#C4A46C"/>
+    <path d="M 169.60000000000002 322.20000000000005 H 248.8 V 331.20000000000005 Q 248.8 352.80000000000007 209.20000000000002 406.80000000000007 Q 169.60000000000002 352.80000000000007 169.60000000000002 331.20000000000005 Z" fill="#C4A46C"/>
+  </g>
+</svg>

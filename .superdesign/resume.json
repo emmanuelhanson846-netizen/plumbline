@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "projectId": "10fcea0f-fa8f-47f2-9a18-3670874edb46",
+  "canvas": "https://superdesign.dev/teams/2017431b-8c5d-4b41-bceb-c529c2bb460c/projects/10fcea0f-fa8f-47f2-9a18-3670874edb46",
+  "brandAssets": {
+    "logo": {
+      "assetKey": "brand-logo-mark-light.svg",
+      "url": "https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/10fcea0f-fa8f-47f2-9a18-3670874edb46/brand-assets/brand-logo-mark-light.svg/logo-mark-light.svg",
+      "source": ".superdesign/brand/logo-mark-light.svg"
+    }
+  },
+  "brandAssetsExtra": {
+    "logoOnLight": {
+      "assetKey": "brand-logo-mark.svg",
+      "url": "https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/10fcea0f-fa8f-47f2-9a18-3670874edb46/brand-assets/brand-logo-mark.svg/logo-mark.svg",
+      "source": ".superdesign/brand/logo-mark.svg"
+    }
+  },
+  "references": {
+    "screens/admin-overview-current-1440": "ba153aee-f77f-4396-9a72-5fa822cc4af8",
+    "screens/home-current-1440": "cb934404-9b7b-48ab-962b-c55b21213555"
+  },
+  "content": {
+    "images/hero-bg-house.jpg": {
+      "nodeId": "93ef7c43-8bf8-4a9d-9af7-366845a2eb3b",
+      "url": "https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/projects/10fcea0f-fa8f-47f2-9a18-3670874edb46/content-assets/images-hero-bg-house.jpg/hero-bg-house.jpg"
+    }
+  },
+  "targets": {
+    "/": {
+      "kind": "existing",
+      "baselineDraftId": "8ebd930b-8c7c-46d9-a3b4-18fd80560500",
+      "activeDraftId": "8ebd930b-8c7c-46d9-a3b4-18fd80560500",
+      "note": "Version 1 stopped after the hero; version 2 (replace) completed all sections. Version 2 is the baseline.",
+      "model": "gemini-3.1-pro",
+      "components": [],
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "src/app/(marketing)/page.tsx:37",
+        "src/app/(marketing)/layout.tsx",
+        "src/components/marketing/site-header.tsx",
+        "src/components/marketing/site-footer.tsx",
+        "src/components/marketing/blocks.tsx",
+        "src/components/marketing/tilt-card.tsx",
+        "src/components/ui/logo.tsx",
+        "src/app/globals.css"
+      ],
+      "createdAt": "2026-12-18"
+    },
+    "/app/admin": {
+      "kind": "existing",
+      "baselineDraftId": "5a56740f-e8cb-47b2-aebe-be7490f62980",
+      "activeDraftId": "5a56740f-e8cb-47b2-aebe-be7490f62980",
+      "model": "gemini-3.1-pro",
+      "components": [],
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "src/app/app/admin/page.tsx:140",
+        "src/app/app/layout.tsx:34",
+        "src/components/portal/sidebar.tsx",
+        "src/components/ui/primitives.tsx",
+        "src/components/ui/logo.tsx",
+        "src/components/charts/charts.tsx",
+        "src/components/admin/action-list.tsx",
+        "src/components/admin/staff-header.tsx",
+        "src/components/portal/chat-menu.tsx",
+        "src/app/globals.css"
+      ],
+      "createdAt": "2026-12-18"
+    }
+  }
+}

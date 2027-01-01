@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Demo site photo placeholder">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3f2"/>
+      <stop offset="1" stop-color="#eef4f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect y="430" width="800" height="170" fill="#d8c7a6"/>
+  <!-- building under construction -->
+  <rect x="250" y="200" width="300" height="250" fill="#e9e3d6" stroke="#b9ad92" stroke-width="3"/>
+  <rect x="285" y="245" width="70" height="90" fill="#cfd8dd" stroke="#9aa6ac" stroke-width="3"/>
+  <rect x="445" y="245" width="70" height="90" fill="#cfd8dd" stroke="#9aa6ac" stroke-width="3"/>
+  <rect x="370" y="330" width="60" height="120" fill="#a98f6a"/>
+  <!-- scaffolding -->
+  <g stroke="#8a97a0" stroke-width="5" opacity="0.8">
+    <line x1="240" y1="190" x2="240" y2="455"/>
+    <line x1="560" y1="190" x2="560" y2="455"/>
+    <line x1="240" y1="270" x2="560" y2="270"/>
+    <line x1="240" y1="360" x2="560" y2="360"/>
+  </g>
+  <!-- crane hint -->
+  <g stroke="#b08a3a" stroke-width="6" fill="none">
+    <line x1="620" y1="120" x2="620" y2="430"/>
+    <line x1="620" y1="130" x2="430" y2="130"/>
+    <line x1="470" y1="130" x2="470" y2="175"/>
+  </g>
+  <text x="400" y="545" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" fill="#6b6150">Demo site photo (no file storage in local mode)</text>
+</svg>
